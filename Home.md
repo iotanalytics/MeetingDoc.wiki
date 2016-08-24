@@ -1,0 +1,6 @@
+Meeting Minutes
+
+==08/19/2016==
+* Maria ...
+* Jose ...
+*
